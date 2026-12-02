@@ -66,7 +66,7 @@
       ]
     },
     {
-      "titulo": "ECG",
+      "titulo": "ECG (SPO2)",
       "unidad": "Lat/min",
       "info": "Calibración de frecuencia cardiaca. Intervalo: 30 a 240 Lat/min",
       "puntos": [

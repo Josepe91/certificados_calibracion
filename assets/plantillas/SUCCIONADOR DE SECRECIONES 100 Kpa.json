@@ -1,10 +1,10 @@
 {
-  "plantilla": "REGULADOR_DE_VACIO.xlsx",
+  "plantilla": "SUCCIONADOR DE SECRECIONES 100 Kpa.xlsx",
   "secciones": [
     {
       "titulo": "PRESIÓN NEGATIVA",
-      "unidad": "mmHg",
-      "info": "Intervalo de medición: 0 a -300 mmHg.",
+      "unidad": "kPa",
+      "info": "Intervalo de medición: 0 a -100 kPa.",
       "puntos": [
         {
           "nominal": 0,
@@ -12,17 +12,17 @@
           "celda_lectura": "B8"
         },
         {
-          "nominal": -100,
+          "nominal": -20,
           "celda_nominal": "A9",
           "celda_lectura": "B9"
         },
         {
-          "nominal": -200,
+          "nominal": -60,
           "celda_nominal": "A10",
           "celda_lectura": "B10"
         },
         {
-          "nominal": -300,
+          "nominal": -100,
           "celda_nominal": "A11",
           "celda_lectura": "B11"
         }

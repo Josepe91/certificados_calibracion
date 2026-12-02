@@ -4,10 +4,10 @@
     {
       "titulo": "TEMPERATURA SONDA",
       "unidad": "°C",
-      "info": "Intervalo de medición: 42.9 a 73.9 °C",
+      "info": "Intervalo de medición: 45 a 75 °C",
       "puntos": [
-        {"nominal": 42.9, "celda_nominal": "B7", "celda_lectura": "D7"},
-        {"nominal": 73.9, "celda_nominal": "B8", "celda_lectura": "D8"}
+        {"nominal": 45, "celda_nominal": "B7", "celda_lectura": "D7"},
+        {"nominal": 75, "celda_nominal": "B8", "celda_lectura": "D8"}
       ]
     }
   ]

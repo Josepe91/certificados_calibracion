@@ -1,0 +1,86 @@
+{
+  "plantilla": "MEZCLADOR DE GASES MEDICINALES AD3000-SPD2.xlsx",
+  "secciones": [
+    {
+      "titulo": "Concentración de oxígeno",
+      "unidad": "% O2",
+      "info": "Intervalo de medición: 40 a 100 % O2",
+      "puntos": [
+        {
+          "nominal": 40,
+          "celda_nominal": "B6",
+          "celda_lectura": "D6"
+        },
+        {
+          "nominal": 60,
+          "celda_nominal": "B7",
+          "celda_lectura": "D7"
+        },
+        {
+          "nominal": 80,
+          "celda_nominal": "B8",
+          "celda_lectura": "D8"
+        },
+        {
+          "nominal": 100,
+          "celda_nominal": "B9",
+          "celda_lectura": "D9"
+        }
+      ]
+    },
+    {
+      "titulo": "Flujómetro 1: 2 a 10 Lpm",
+      "unidad": "Lpm",
+      "info": "Intervalo de medición: 2 a 10 Lpm",
+      "puntos": [
+        {
+          "nominal": 2,
+          "celda_nominal": "B15",
+          "celda_lectura": "D15"
+        },
+        {
+          "nominal": 4,
+          "celda_nominal": "B16",
+          "celda_lectura": "D16"
+        },
+        {
+          "nominal": 8,
+          "celda_nominal": "B17",
+          "celda_lectura": "D17"
+        },
+        {
+          "nominal": 10,
+          "celda_nominal": "B18",
+          "celda_lectura": "D18"
+        }
+      ]
+    },
+    {
+      "titulo": "Flujómetro 2: 0,1 a 1 Lpm",
+      "unidad": "Lpm",
+      "info": "Intervalo de medición: 0,1 a 1 Lpm",
+      "puntos": [
+        {
+          "nominal": 0.2,
+          "celda_nominal": "B24",
+          "celda_lectura": "D24"
+        },
+        {
+          "nominal": 0.4,
+          "celda_nominal": "B25",
+          "celda_lectura": "D25"
+        },
+        {
+          "nominal": 0.8,
+          "celda_nominal": "B26",
+          "celda_lectura": "D26"
+        },
+        {
+          "nominal": 1,
+          "celda_nominal": "B27",
+          "celda_lectura": "D27"
+        }
+      ]
+    }
+  ]
+}

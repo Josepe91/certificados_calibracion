@@ -1,0 +1,30 @@
+{
+  "plantilla": "HUMIDIFICADOR VADI VH-1500.xlsx",
+  "secciones": [
+    {
+      "titulo": "TEMPERATURA SONDA",
+      "unidad": "°C",
+      "info": "Rangos de la plantilla; nominal = punto medio de cada rango",
+      "puntos": [
+        {
+          "nominal": 28,
+          "celda_nominal": "B7",
+          "celda_lectura": "D7",
+          "etiqueta": "Rango 26 a 30"
+        },
+        {
+          "nominal": 32,
+          "celda_nominal": "B8",
+          "celda_lectura": "D8",
+          "etiqueta": "Rango 30 a 34"
+        },
+        {
+          "nominal": 34.5,
+          "celda_nominal": "B9",
+          "celda_lectura": "D9",
+          "etiqueta": "Rango 33 a 36"
+        }
+      ]
+    }
+  ]
+}

@@ -226,28 +226,6 @@
           "celda_lectura": "T33"
         }
       ]
-    },
-    {
-      "titulo": "CO",
-      "unidad": "%",
-      "info": "Calibración de monóxido de carbono. Intervalo: 1 a 20 %",
-      "puntos": [
-        {
-          "nominal": 1,
-          "celda_nominal": "AA35",
-          "celda_lectura": "AC35"
-        },
-        {
-          "nominal": 10,
-          "celda_nominal": "AA36",
-          "celda_lectura": "AC36"
-        },
-        {
-          "nominal": 20,
-          "celda_nominal": "AA37",
-          "celda_lectura": "AC37"
-        }
-      ]
     }
   ]
 }

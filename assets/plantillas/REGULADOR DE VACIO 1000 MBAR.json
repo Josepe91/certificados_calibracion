@@ -1,0 +1,32 @@
+{
+  "plantilla": "REGULADOR DE VACIO 1000 MBAR.xlsx",
+  "secciones": [
+    {
+      "titulo": "PRESIÓN NEGATIVA",
+      "unidad": "mbar",
+      "info": "Intervalo de medición: 0 a -900 mbar.",
+      "puntos": [
+        {
+          "nominal": 0,
+          "celda_nominal": "A8",
+          "celda_lectura": "B8"
+        },
+        {
+          "nominal": -300,
+          "celda_nominal": "A9",
+          "celda_lectura": "B9"
+        },
+        {
+          "nominal": -600,
+          "celda_nominal": "A10",
+          "celda_lectura": "B10"
+        },
+        {
+          "nominal": -900,
+          "celda_nominal": "A11",
+          "celda_lectura": "B11"
+        }
+      ]
+    }
+  ]
+}

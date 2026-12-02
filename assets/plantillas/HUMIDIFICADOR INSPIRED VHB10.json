@@ -1,0 +1,27 @@
+{
+  "plantilla": "HUMIDIFICADOR INSPIRED VHB10.xlsx",
+  "secciones": [
+    {
+      "titulo": "TEMPERATURA DE PLACA",
+      "unidad": "°C",
+      "info": "Intervalo de medición: 45 a 80 °C",
+      "puntos": [
+        {
+          "nominal": 45,
+          "celda_nominal": "B7",
+          "celda_lectura": "D7"
+        },
+        {
+          "nominal": 60,
+          "celda_nominal": "B8",
+          "celda_lectura": "D8"
+        },
+        {
+          "nominal": 80,
+          "celda_nominal": "B9",
+          "celda_lectura": "D9"
+        }
+      ]
+    }
+  ]
+}
